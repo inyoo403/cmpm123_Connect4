@@ -1,0 +1,10 @@
+^C:\USERS\YOOIN\DOWNLOADS\CONNECT-4-123-MAIN\BUILD\CMAKEFILES\4C0C345F1D85BEAD8452D84E9682DF2D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/yooin/Downloads/connect-4-123-main -BC:/Users/yooin/Downloads/connect-4-123-main/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/yooin/Downloads/connect-4-123-main/build/tictactoe.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

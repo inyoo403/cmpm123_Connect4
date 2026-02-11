@@ -1,0 +1,9 @@
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/Experimental.dir
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/Nightly.dir
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/Continuous.dir
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/NightlyMemoryCheck.dir
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/demo.dir
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/PACKAGE.dir
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/yooin/Downloads/connect-4-123-main/build/CMakeFiles/ZERO_CHECK.dir

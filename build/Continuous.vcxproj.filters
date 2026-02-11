@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\yooin\Downloads\connect-4-123-main\build\CMakeFiles\4c0c345f1d85bead8452d84e9682df2d\Continuous.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\yooin\Downloads\connect-4-123-main\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\yooin\Downloads\connect-4-123-main\build\CMakeFiles\Continuous" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7A879002-CAF1-3B9D-B4A3-4C993D58565E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

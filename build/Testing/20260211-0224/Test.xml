@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Win32-MSBuild"
+	BuildStamp="20260211-0224-Experimental"
+	Name="X"
+	Generator="ctest-4.2.2"
+	CompilerName="C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/cl.exe"
+	CompilerVersion="19.50.35723.0"
+	OSName="Windows"
+	Hostname="X"
+	OSRelease="10.0.26200"
+	OSVersion="Windows 10"
+	OSPlatform="AMD64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="14"
+	ModelName=""
+	ProcessorCacheSize="-1"
+	NumberOfLogicalCPU="6"
+	NumberOfPhysicalCPU="6"
+	TotalVirtualMemory="31596"
+	TotalPhysicalMemory="16236"
+	LogicalProcessorsPerPhysical="1"
+	ProcessorClockFrequency="3601"
+	>
+	<Testing>
+		<StartDateTime>Feb 10 18:25 태평양 표준시</StartDateTime>
+		<StartTestTime>1770776720</StartTestTime>
+		<TestList/>
+		<EndDateTime>Feb 10 18:25 태평양 표준시</EndDateTime>
+		<EndTestTime>1770776720</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
